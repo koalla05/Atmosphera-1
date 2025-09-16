@@ -1,0 +1,17 @@
+# FastAPI backend
+fastapi
+uvicorn
+
+# Pydantic for request validation
+pydantic
+
+# Core utilities
+numpy
+regex
+
+# Hugging Face transformer model
+transformers
+torch
+
+# spaCy for the second model
+spacy
