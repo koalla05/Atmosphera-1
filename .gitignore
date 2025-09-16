@@ -1,0 +1,11 @@
+# Documentation
+documentation/
+
+# Python virtual environments
+HuggingFace/atm_env/
+spaCy_project/label_env/
+spaCy_project/specy_venv/
+
+# Trained models (large files)
+HuggingFace/full_trained_ner_model/
+spaCy_project/full_ner_model/
